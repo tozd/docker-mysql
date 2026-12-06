@@ -25,10 +25,6 @@ Available as:
 - `/var/log/mysql`: Log files. Logs are **not** rotated.
 - `/var/lib/mysql`: Persist this volume to not lose state.
 
-## Variables
-
-- `MYSQL_DATA_CHOWN`: If set, then container will on startup change ownership of all files in `/var/lib/mysql` to MySQL. Use if you copied data into the volume from elsewhere.
-
 ## Ports
 
 - `3306/tcp`: Port on which MySQL listens.
